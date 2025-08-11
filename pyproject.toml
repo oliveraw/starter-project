@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==75.8.2"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages]
+find = { where=["src"] }
+
+[project]
+name = "starter-project"
+version = "0"
+description = "A simple Python project."
+authors = [
+    { name = "Oliver Wang", email = "oliver@hoverq.org" },
+    { name = "Rajiv Parimi", email = "rajiv@hoverq.org" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "setuptools==75.8.2",
+    #    "setuptools-scm==8.1.0",
+    "black==25.1.0",
+    "isort==5.13.2",
+    "flake8==7.0.0",
+    "pip-tools==7.4.1",
+    "typer==0.12.3",
+    #    "bump2version==1.0.1",
+    #    "flatformdirs>=2,<4.0"
+]
+
+[project.scripts]
+starter_app = "cli:app"
