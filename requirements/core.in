@@ -3,3 +3,6 @@ typer
 
 # notebooks
 ipykernel
+
+# dev
+pre-commit

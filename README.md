@@ -1,7 +1,20 @@
 # webcrawler
 
-test adding
-test 2
+## Install the Project
+```
+pip install -e .
+pip install -r requirements/agents.txt      # contains core
+```
+
+## Changing requirements
+Keeping separate dependencies for core vs agent, need to compile the dependencies to a .txt to lock versions.
+```
+pip-compile requirements/core.in -o requirements/core.txt
+pip-compile requirements/agents.in -o requirements/agents.txt
+```
+
+=================
+
 
 ## Getting started
 
