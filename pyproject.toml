@@ -29,3 +29,12 @@ dependencies = [
 
 [project.scripts]
 starter_app = "cli:app"
+
+
+# should this move?
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]  # Flake8 errors (E,F), I = isort (only lint, not fix here)
