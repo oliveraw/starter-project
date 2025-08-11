@@ -4,6 +4,7 @@
 ```
 pip install -e .
 pip install -r requirements/agents.txt      # contains core
+pre-commit install
 ```
 
 ## Changing requirements
